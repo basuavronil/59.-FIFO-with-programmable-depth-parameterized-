@@ -7,7 +7,7 @@ module fifo_param #(
       
     // Control Signals
     input  wire             wr,
-    input  wire             rd,
+    input  wire             rd,  
     
     // Data Interfaces
     input  wire [WIDTH-1:0] w_data,
