@@ -15,7 +15,7 @@ module fifo_param #(
     output wire             full,
     output wire             empty
 );
-
+  
     // Calculate pointer width automatically using $clog2
     // Localparam ADDR_WIDTH = $clog2(DEPTH)
     // For DEPTH = 8, ADDR_WIDTH = 3. Pointer width = ADDR_WIDTH + 1 = 4 bits.
