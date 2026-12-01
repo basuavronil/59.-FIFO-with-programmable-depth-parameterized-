@@ -53,5 +53,4 @@ module fifo_param #(
             end
         end
     end
-
 endmodule
