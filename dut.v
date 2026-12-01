@@ -4,7 +4,7 @@ module fifo_param #(
 )(
     input  wire             clk,
     input  wire             rst,
-    // Control Signals
+    // Control Signals   
     input  wire             wr,
     input  wire             rd,  
     // Data Interfaces
